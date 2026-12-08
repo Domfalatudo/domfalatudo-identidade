@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 {
+=======
+﻿{
+>>>>>>> 646ec67eba97c9ce0bbfd32e7eb211ddafdb1838
   "name": "domfalatudo",
   "private": true,
   "engines": {
@@ -7,4 +11,8 @@
   "scripts": {
     "dev": "vercel dev"
   }
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> 646ec67eba97c9ce0bbfd32e7eb211ddafdb1838
